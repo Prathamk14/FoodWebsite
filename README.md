@@ -45,7 +45,7 @@ Build Tool: Maven
 
 Clone the repository
 
-git clone https://github.com/yourusername/FoodWebsite.git
+git clone https://github.com/Prathamk14/FoodWebsite
 cd FoodWebsite
 
 
